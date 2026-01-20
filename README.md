@@ -1,6 +1,5 @@
 # lista_de_alunos.py-
 
-students: List[Dict[str, object]] = [
     {"name": "Astrid", "age": 16.5, "nationality": "Brazilian"},
     {"name": "Yuki", "age": 15, "nationality": "Japanese"},
     {"name": "Daniel", "age": 17, "nationality": "Israeli"},
